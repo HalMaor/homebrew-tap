@@ -1,9 +1,9 @@
 cask "cf10" do
-  version "3.1.4"
+  version "3.1.5"
 
   on_macos do
     on_arm do
-      sha256 "6b3d1314f98a84e6dea464c37260f0c116388a4a672247911a670f502edd7c27"
+      sha256 "effd12729344f4b25f9d28ea5017cb55361e73ff43f6abbca34d85fd1f3ecf97"
       url "https://codeforge-cf10-hub.albatross-weather-storm-catalog.workers.dev/v1/download/#{version}/darwin-arm64"
       binary "coreforge-cf10-#{version}-darwin-arm64/cf10"
       binary "coreforge-cf10-#{version}-darwin-arm64/cf10-agent"
@@ -13,7 +13,7 @@ cask "cf10" do
 
   on_linux do
     on_intel do
-      sha256 "56456a230776145a747dcd30101428e7a15348f7d1f287566d17228086b13bd2"
+      sha256 "26ce11cbf1a058780bf9f51d9fb13aa5402080f73ead9fc3c613cc6753a91a00"
       url "https://codeforge-cf10-hub.albatross-weather-storm-catalog.workers.dev/v1/download/#{version}/linux-x86_64"
       binary "coreforge-cf10-#{version}-linux-x86_64/cf10"
       binary "coreforge-cf10-#{version}-linux-x86_64/cf10-agent"
@@ -27,17 +27,15 @@ cask "cf10" do
 
   caveats <<~EOS
     CoreForge 10 (CF-10 v#{version}) is proprietary compiled software governed by
-    CF10-TERMS-EULA-1.2 at https://coreforge10.com/terms/ (human web consent required;
+    CF10-TERMS-EULA-1.2 at https://coreforge10.com/terms/ (human interactive consent required;
     automated AI agents cannot accept the EULA on a human user's behalf).
 
-    1. Start a 14-day (336-hour from first activation) no-card full-GPU trial:
-         https://coreforge10.com/#trial?ref=homebrew&ch=pkg
-    2. Activate via CLI or open the 127.0.0.1 1-screen browser setup wizard:
-         cf10 activate --license-key <YOUR_KEY>
+    1. Start and activate a 14-day (336-hour) no-card full-GPU trial in 1 step:
          cf10 ui
-    3. Verify Ed25519 BinarySeal integrity:
+       (or in an interactive terminal: cf10 trial)
+    2. Verify Ed25519 BinarySeal integrity:
          cf10 verify-seal --require-compiled
 
-    Linux OCR note: install system tesseract (>= 4.1.1) for scanned-document and image OCR.
+    Linux OCR note: install system tesseract (>= 4.1.1) for scanned-document PDF OCR.
   EOS
 end
