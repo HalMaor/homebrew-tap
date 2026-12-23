@@ -13,7 +13,7 @@ cask "cf10" do
 
   on_linux do
     on_intel do
-      sha256 "26ce11cbf1a058780bf9f51d9fb13aa5402080f73ead9fc3c613cc6753a91a00"
+      sha256 "97e517088c68cc9705aaecbe5e7a55d4b9cadcdfb9b78d90c767299a0d53b48a"
       url "https://codeforge-cf10-hub.albatross-weather-storm-catalog.workers.dev/v1/download/#{version}/linux-x86_64"
       binary "coreforge-cf10-#{version}-linux-x86_64/cf10"
       binary "coreforge-cf10-#{version}-linux-x86_64/cf10-agent"
