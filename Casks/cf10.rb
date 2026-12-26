@@ -3,7 +3,7 @@ cask "cf10" do
 
   on_macos do
     on_arm do
-      sha256 "c09d7cda0f8a58d6bd633b1423ddd8e847220570bf3c6d6fd700dac959369b60"
+      sha256 "93a84cddb5310ed4aa330def5c4a9bc71d7d21b0ce00707c2b30799a5aed3811"
       url "https://codeforge-cf10-hub.albatross-weather-storm-catalog.workers.dev/v1/download/#{version}/darwin-arm64"
       binary "coreforge-cf10-#{version}-darwin-arm64/cf10"
       binary "coreforge-cf10-#{version}-darwin-arm64/cf10-agent"

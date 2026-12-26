@@ -3,7 +3,7 @@ cask "cf10-db" do
 
   on_macos do
     on_arm do
-      sha256 "ac07a1339afb101115cdd58081d6a58e805cc62f17767af934ddfa14c0b4b92d"
+      sha256 "a8c2082d564f3b88eceb3d3113a5f559d51d5618c549c66ad7a05d2910977fcb"
       url "https://codeforge-cf10-hub.albatross-weather-storm-catalog.workers.dev/v1/db-download/#{version}/darwin-arm64",
           verified: "codeforge-cf10-hub.albatross-weather-storm-catalog.workers.dev/"
       binary "coreforge-cf10-db-#{version}-darwin-arm64/cf10-db"
