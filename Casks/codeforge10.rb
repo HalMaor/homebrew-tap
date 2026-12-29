@@ -4,8 +4,7 @@ cask "codeforge10" do
   on_macos do
     on_arm do
       sha256 "7c928581368ae05892548cfe2b41ba25c0d3b2f86d9d01c2be8f4ebe46ce2974"
-      url "https://codeforge-cf10-hub.albatross-weather-storm-catalog.workers.dev/v1/codeforge-download/#{version}/darwin-arm64",
-          verified: "codeforge-cf10-hub.albatross-weather-storm-catalog.workers.dev/"
+      url "https://coreforge10.com/downloads/codeforge-#{version}-darwin-arm64.tar.gz"
       binary "codeforge-#{version}-darwin-arm64/codeforge"
     end
   end
@@ -13,8 +12,7 @@ cask "codeforge10" do
   on_linux do
     on_intel do
       sha256 "fd486adc79cdb2e5c768cb215c1f4cf55c4ed8d94129fba03fd6e1ddeff7e6e1"
-      url "https://codeforge-cf10-hub.albatross-weather-storm-catalog.workers.dev/v1/codeforge-download/#{version}/linux-x86_64",
-          verified: "codeforge-cf10-hub.albatross-weather-storm-catalog.workers.dev/"
+      url "https://coreforge10.com/downloads/codeforge-#{version}-linux-x86_64.tar.gz"
       binary "codeforge-#{version}-linux-x86_64/codeforge"
     end
   end
