@@ -10,7 +10,6 @@ cask "cf10" do
       binary "coreforge-cf10-#{version}-darwin-arm64/cf10-mcp"
     end
   end
-
   on_linux do
     on_intel do
       sha256 "ecc0d2092ee02f50f6c460d7962f24f0bf83314234dbeed35f5e65edeab0d92d"
@@ -22,12 +21,12 @@ cask "cf10" do
   end
 
   name "CoreForge 10"
-  desc "Local multi-core CPU SIMD and GPU compute, spatial/vector, SQLite/D1, and 2-tool MCP engine"
+  desc "Local multi-core CPU SIMD, GPU spatial/vector, SQLite/D1, and MCP engine"
   homepage "https://coreforge10.com/"
 
   caveats <<~EOS
     CoreForge 10 (CF-10 v#{version}) is proprietary compiled software governed by
-    CF10-TERMS-EULA-1.3 at https://coreforge10.com/terms/ ($0.00 14-day full-GPU free trial,
+    CF10-TERMS-EULA-1.4 at https://coreforge10.com/terms/ ($0.00 14-day full-GPU free trial,
     no card or auto-renewal; set CF10_NO_AUTO_TRIAL=1 to opt out or run cf10 trial --revoke).
 
     1. Open the local control console (or let your AI agent activate on first batch call):

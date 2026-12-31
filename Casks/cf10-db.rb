@@ -10,7 +10,6 @@ cask "cf10-db" do
       binary "coreforge-cf10-db-#{version}-darwin-arm64/cf10-db-agent"
     end
   end
-
   on_linux do
     on_intel do
       sha256 "cc125a49cb9aef6ce268d71d5865d52fae19d96733de9e508d1c7ef71e0722da"
@@ -27,7 +26,7 @@ cask "cf10-db" do
 
   caveats <<~EOS
     CF-10 DB-Stream (v#{version}) is proprietary compiled software governed by
-    CF10-TERMS-EULA-1.3 at https://coreforge10.com/terms/ ($0.00 14-day free trial,
+    CF10-TERMS-EULA-1.4 at https://coreforge10.com/terms/ ($0.00 14-day free trial,
     no card or auto-renewal; set CF10_NO_AUTO_TRIAL=1 to opt out or run cf10-db trial --revoke).
 
     1. Open the branded 6-card local control console (trial, email login, 1-click AI agent setup):
